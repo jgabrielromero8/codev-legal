@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidad - ConsultCFDI</title>
+<style>
+    body { font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #263238; }
+    h1 { color: #F97316; border-bottom: 2px solid #F97316; padding-bottom: 10px; }
+    h2 { color: #EA6C0A; margin-top: 30px; }
+    .fecha { color: #607D8B; font-size: 14px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .contacto { background: #FFF7ED; padding: 15px; border-radius: 8px; margin-top: 30px; border-left: 4px solid #F97316; }
+</style>
+</head>
+<body>
+
+<h1>📄 Política de Privacidad — ConsultCFDI</h1>
+<p class="fecha">Última actualización: Agosto 2026</p>
+
+<p>ConsultCFDI ("la aplicación", "nosotros") es desarrollada por CoDev. Esta política describe cómo se maneja la información dentro de la aplicación.</p>
+
+<h2>1. Información que maneja la aplicación</h2>
+<p>ConsultCFDI es una herramienta para consultar, descargar y validar Comprobantes Fiscales Digitales por Internet (CFDIs) del Servicio de Administración Tributaria (SAT) de México. La aplicación permite al usuario registrar y administrar:</p>
+<ul>
+    <li>Datos del contribuyente: RFC, nombre o razón social y régimen fiscal — obtenidos automáticamente desde el certificado FIEL (.cer) cargado por el usuario.</li>
+    <li>Certificado FIEL: los bytes del archivo .cer se almacenan cifrados en la base de datos local. El archivo .key y su contraseña se utilizan únicamente durante el proceso de validación o descarga masiva y <strong>nunca se almacenan</strong>.</li>
+    <li>CFDIs consultados o cargados: UUID, RFC emisor/receptor, importes, fechas y estatus ante el SAT.</li>
+    <li>Solicitudes de descarga masiva realizadas ante el SAT: ID de solicitud, estado, fechas y paquetes descargados.</li>
+</ul>
+
+<h2>2. Dónde se almacena la información</h2>
+<p>Toda la información descrita en la sección anterior se almacena <strong>localmente en el dispositivo</strong> donde está instalada la aplicación (base de datos local SQLite). ConsultCFDI no envía esta información a servidores externos ni a la nube.</p>
+<p><strong>Comunicación con el SAT:</strong> para realizar consultas y descargas masivas, la aplicación se comunica directamente con los servicios web oficiales del SAT utilizando el certificado FIEL del contribuyente. Esta comunicación es estrictamente entre el dispositivo del usuario y los servidores del SAT — CoDev no intermedia ni tiene acceso a estos datos.</p>
+<p><strong>Respaldo voluntario:</strong> la aplicación ofrece una función opcional para que el usuario genere manualmente un archivo de respaldo cifrado con contraseña y lo comparta usando las apps instaladas en su dispositivo (por ejemplo, Google Drive, correo electrónico). CoDev no tiene acceso ni control sobre el archivo una vez compartido.</p>
+
+<h2>3. Información de suscripción y pagos</h2>
+<p>Si el usuario adquiere la versión Premium, el procesamiento del pago se realiza a través de <strong>Google Play Billing</strong>. ConsultCFDI no almacena ni tiene acceso a datos de tarjetas de crédito o débito; estos son procesados directamente por Google de acuerdo con su propia política de privacidad.</p>
+
+<h2>4. Publicidad</h2>
+<p>La versión gratuita de ConsultCFDI muestra anuncios publicitarios proporcionados por <strong>Google AdMob</strong>. Esta red puede recopilar identificadores de dispositivo y datos de uso conforme a sus propias políticas de privacidad, con el fin de mostrar anuncios relevantes. Al adquirir la versión Premium, los anuncios se desactivan por completo.</p>
+
+<h2>5. Permisos utilizados</h2>
+<ul>
+    <li><strong>Internet:</strong> requerido para consultar el estatus de CFDIs ante el SAT, realizar descargas masivas, mostrar publicidad (versión gratuita) y procesar la suscripción Premium.</li>
+    <li><strong>Almacenamiento:</strong> requerido para cargar archivos XML y certificados FIEL desde el dispositivo, exportar reportes Excel, y para la función opcional de respaldo y restauración de datos.</li>
+    <li><strong>ID de publicidad (AD_ID):</strong> requerido en Android 13+ para que Google AdMob funcione correctamente. En la versión Premium este permiso no se utiliza para mostrar anuncios.</li>
+</ul>
+
+<h2>6. Responsabilidad fiscal y confidencialidad</h2>
+<p>ConsultCFDI es una herramienta de uso fiscal. El contribuyente que utiliza la aplicación es responsable de la correcta gestión y confidencialidad de su certificado FIEL y de la información fiscal almacenada. CoDev recomienda mantener el dispositivo protegido con contraseña y realizar respaldos periódicos de la información.</p>
+
+<h2>7. Menores de edad</h2>
+<p>La aplicación está diseñada para ser utilizada por contribuyentes, contadores y administradores fiscales. No está dirigida a menores de edad ni recopila información de niños de forma intencional.</p>
+
+<h2>8. Cambios a esta política</h2>
+<p>Esta política puede actualizarse periódicamente para reflejar cambios en la aplicación o en requerimientos legales. La fecha de la última actualización se muestra al inicio de este documento.</p>
+
+<h2>9. Contacto</h2>
+<div class="contacto">
+    <p>Si tienes preguntas sobre esta política de privacidad, puedes contactarnos en:</p>
+    <p><strong>Correo:</strong> codev.app.desarrollo@gmail.com</p>
+    <p><strong>Desarrollador:</strong> CoDev</p>
+</div>
+
+</body>
+</html>

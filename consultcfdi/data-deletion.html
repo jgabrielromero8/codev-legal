@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eliminación de Datos - ConsultCFDI</title>
+<style>
+    body { font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #263238; }
+    h1 { color: #F97316; border-bottom: 2px solid #F97316; padding-bottom: 10px; }
+    h2 { color: #EA6C0A; margin-top: 30px; }
+    .fecha { color: #607D8B; font-size: 14px; }
+    ul, ol { padding-left: 24px; }
+    li { margin-bottom: 8px; }
+    .contacto { background: #FFF7ED; padding: 15px; border-radius: 8px; margin-top: 20px; border-left: 4px solid #F97316; }
+    .aviso { background: #FFF3E0; padding: 15px; border-radius: 8px; margin: 20px 0; border-left: 4px solid #F9A825; }
+    table { border-collapse: collapse; width: 100%; margin: 16px 0; }
+    th, td { border: 1px solid #CFD8DC; padding: 10px; text-align: left; }
+    th { background: #FFF7ED; color: #EA6C0A; }
+</style>
+</head>
+<body>
+
+<h1>📄 Eliminación de Datos — ConsultCFDI</h1>
+<p class="fecha">Última actualización: Agosto 2026</p>
+
+<p><strong>ConsultCFDI</strong>, desarrollada por <strong>CoDev</strong>, es una herramienta para consultar, descargar y validar CFDIs del SAT. Esta página explica cómo eliminar tus datos de la aplicación.</p>
+
+<div class="aviso">
+    <strong>⚠️ Importante:</strong> ConsultCFDI almacena toda la información <strong>únicamente de forma local en tu dispositivo</strong> — nunca se envía ni se guarda ninguna copia en servidores de CoDev. Al eliminar los datos del dispositivo, simplemente dejan de existir; no hay ninguna copia adicional en ningún otro lugar.
+</div>
+
+<h2>1. Eliminar datos específicos dentro de la app</h2>
+<p>Puedes eliminar cualquier información directamente desde la aplicación sin necesidad de contactar a nadie:</p>
+
+<h3>Contribuyentes y certificados FIEL</h3>
+<ol>
+    <li>Abre ConsultCFDI en tu dispositivo.</li>
+    <li>Ve a la pestaña <strong>Contribuyente</strong>.</li>
+    <li>Toca el ícono de menú <strong>☰</strong> para abrir el panel de contribuyentes.</li>
+    <li>Toca el botón <strong>⋮</strong> junto al contribuyente que deseas eliminar.</li>
+    <li>Selecciona <strong>"🗑 Eliminar"</strong>.</li>
+    <li>Elige si deseas eliminar solo el contribuyente o también todos sus CFDIs y solicitudes de descarga asociados.</li>
+</ol>
+
+<h3>CFDIs individuales</h3>
+<ol>
+    <li>Ve a la pestaña <strong>Consulta</strong>.</li>
+    <li>Busca el CFDI que deseas eliminar usando los filtros disponibles.</li>
+    <li>Los registros pueden eliminarse eliminando el contribuyente asociado desde la pestaña Contribuyente.</li>
+</ol>
+
+<h3>Todos los datos de la aplicación (borrado completo)</h3>
+<p>Para eliminar absolutamente toda la información almacenada por ConsultCFDI:</p>
+<ul>
+    <li><strong>Opción 1:</strong> Desinstala la aplicación de tu dispositivo Android.</li>
+    <li><strong>Opción 2:</strong> Ve a <em>Configuración del sistema → Apps → ConsultCFDI → Almacenamiento → Borrar datos</em>.</li>
+</ul>
+<p>Ambas opciones eliminan permanentemente toda la base de datos local, incluyendo CFDIs, solicitudes de descarga masiva, contribuyentes y certificados FIEL almacenados.</p>
+
+<h2>2. Qué datos se eliminan y períodos de retención</h2>
+<p>CoDev no conserva ningún período de retención sobre estos datos — al eliminarse en el dispositivo no permanece ninguna copia en servidores de CoDev. La siguiente tabla detalla cada tipo de dato:</p>
+
+<table>
+    <tr><th>Tipo de dato</th><th>¿Se elimina?</th><th>Notas</th></tr>
+    <tr><td>Datos del contribuyente (RFC, nombre, régimen fiscal)</td><td>Sí, de inmediato</td><td>Al eliminar el contribuyente desde el menú ⋮ o al desinstalar la app</td></tr>
+    <tr><td>Certificado FIEL (.cer cifrado)</td><td>Sí, de inmediato</td><td>Eliminado junto con el contribuyente; el .key nunca se almacena</td></tr>
+    <tr><td>CFDIs consultados o cargados</td><td>Sí, de inmediato</td><td>Al eliminar el contribuyente con borrado en cascada, o al desinstalar la app</td></tr>
+    <tr><td>Solicitudes de descarga masiva</td><td>Sí, de inmediato</td><td>Vinculadas al RFC del contribuyente; se eliminan en cascada</td></tr>
+    <tr><td>Información de suscripción Premium (vía Google Play)</td><td>Gestionada por Google Play</td><td>Cancelar la suscripción desde Google Play no elimina los datos fiscales — son independientes</td></tr>
+</table>
+
+<p><strong>Nota sobre respaldos compartidos:</strong> si usaste la función opcional de respaldo para compartir una copia cifrada fuera de la app (por ejemplo, a Google Drive o por correo), esa copia queda fuera del alcance de ConsultCFDI y de CoDev — su eliminación depende de ti, directamente en el servicio donde decidiste guardarla.</p>
+
+<h2>3. Solicitar eliminación por correo</h2>
+<p>Si por cualquier razón no puedes acceder a la aplicación para eliminar tus datos, puedes escribirnos al correo indicado al final de esta página. Dado que CoDev no conserva copias de tu información en servidores propios, te orientaremos sobre los pasos alternativos para eliminarla desde tu dispositivo.</p>
+
+<h2>4. Contacto</h2>
+<div class="contacto">
+    <p>Si tienes dudas sobre este proceso, puedes escribirnos a:</p>
+    <p><strong>Correo:</strong> codev.app.desarrollo@gmail.com</p>
+    <p><strong>Desarrollador:</strong> CoDev — App: ConsultCFDI</p>
+</div>
+
+</body>
+</html>
