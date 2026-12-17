@@ -21,7 +21,7 @@
 <body>
 
 <h1>🦷 Eliminación de Datos — DentaLogistic</h1>
-<p class="fecha">Última actualización: Julio 2026</p>
+<p class="fecha">Última actualización: diciembre de 2026</p>
 
 <p><strong>DentaLogistic</strong>, desarrollada por <strong>CoDev</strong>, es una herramienta de gestión para consultorios y clínicas dentales. Esta página explica cómo solicitar la eliminación de tus datos, según corresponda.</p>
 
@@ -40,7 +40,8 @@
     <li>Abre DentaLogistic en tu dispositivo.</li>
     <li>Ve al módulo correspondiente: <strong>Pacientes</strong>, <strong>Tratamientos</strong>, <strong>Citas</strong> o <strong>Caja</strong>.</li>
     <li>Toca el menú de opciones (ícono ⋯) sobre el registro que deseas eliminar.</li>
-    <li>Selecciona <strong>"🗑️ Eliminar"</strong> y confirma la acción.</li>
+    <li>Selecciona <strong>"🗑️ Eliminar"</strong> y confirma la acción. Un paciente con expediente clínico no se borra por separado: se archiva con <strong>"📦 Archivar"</strong> para no perder el expediente, y se puede reactivar. Un paciente sin expediente se puede borrar con <strong>"🗑️ Borrar definitivamente"</strong>.</li>
+    <li>Si conectaste Google Calendar: en <em>Mi Clínica</em>, toca <strong>Desconectar</strong>. La app revoca el permiso y te ofrece borrar de tu Google Calendar los eventos que creó. También puedes borrarlos directamente en Google Calendar.</li>
     <li>Para eliminar <strong>todos</strong> los datos almacenados por la app (borrado completo): desinstala la aplicación de tu dispositivo, o ve a <em>Configuración del sistema → Apps → DentaLogistic → Almacenamiento → Borrar datos</em>.</li>
 </ol>
 
@@ -56,10 +57,12 @@
 <p>Como ya se explicó al inicio de esta página, CoDev no conserva ningún periodo de retención adicional sobre estos datos: al eliminarse en el dispositivo, no permanece ninguna copia en servidores de CoDev. La siguiente tabla detalla cada tipo de dato y cómo se elimina:</p>
 <table>
     <tr><th>Tipo de dato</th><th>¿Se elimina?</th><th>Notas</th></tr>
-    <tr><td>Datos de pacientes y prospectos (nombre, teléfono, correo, fecha de nacimiento)</td><td>Sí, de inmediato</td><td>Al eliminar el registro o desinstalar la app</td></tr>
+    <tr><td>Datos de pacientes y prospectos (nombre, teléfono, correo, fecha de nacimiento)</td><td>Sí, de inmediato</td><td>Al eliminar el registro o desinstalar la app. Un paciente con expediente clínico se archiva en lugar de borrarse; sus datos se eliminan al borrar los datos de la app o desinstalarla</td></tr>
     <tr><td>Historial clínico y tratamientos dentales</td><td>Sí, de inmediato</td><td>Vinculado al registro del paciente</td></tr>
     <tr><td>Citas agendadas</td><td>Sí, de inmediato</td><td>Al eliminar la cita o el paciente asociado</td></tr>
     <tr><td>Eventos de citas en el calendario del dispositivo (solo si activaste la sincronización opcional)</td><td>Sí</td><td>Al eliminar la cita se elimina su evento. Al desactivar la sincronización en Mi Clínica puedes elegir borrar todos los eventos creados; también se eliminan al borrar los datos o desinstalar la app. Si compartiste archivos .ics, esas copias dependen de ti</td></tr>
+    <tr><td>Eventos en Google Calendar (solo si conectaste tu cuenta de Google)</td><td>Sí</td><td>Al desconectar en Mi Clínica puedes elegir borrar los eventos creados por la app. Como están en tu cuenta de Google, también puedes borrarlos en Google Calendar. Desinstalar la app no los borra de Google</td></tr>
+    <tr><td>Reservas importadas de tu página de reservas de Google (nombre y correo de quien reservó)</td><td>Sí, de inmediato</td><td>Se guardan solo en el dispositivo; se eliminan al borrar la cita, borrar los datos de la app o desinstalarla</td></tr>
     <tr><td>Movimientos de caja (ingresos/egresos)</td><td>Sí, de inmediato</td><td>Al eliminar el registro correspondiente</td></tr>
     <tr><td>Imágenes y documentos clínicos (módulo Imagenología)</td><td>Sí, de inmediato</td><td>Al eliminar el registro individual, el paciente asociado, o desinstalar la app</td></tr>
     <tr><td>Información de la suscripción Premium (vía Google Play)</td><td>Gestionada por Google Play</td><td>Cancelar desde Google Play no elimina datos de pacientes — son independientes</td></tr>

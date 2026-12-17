@@ -11,61 +11,101 @@
     .fecha { color: #607D8B; font-size: 14px; }
     ul { padding-left: 20px; }
     .contacto { background: #E3F2FD; padding: 15px; border-radius: 8px; margin-top: 30px; }
+    .english { background: #F5F7FA; border: 1px solid #E0E0E0; padding: 15px 20px; border-radius: 8px; margin-top: 40px; }
+    nav a { color: #1976D2; text-decoration: none; margin-right: 16px; font-size: 14px; }
 </style>
 </head>
 <body>
 
-<h1>🦷 Política de Privacidad — DentaLogistic</h1>
-<p class="fecha">Última actualización: Noviembre 2026</p>
+<nav><a href="../">CoDev</a><a href="./">DentaLogistic</a><a href="data-deletion.html">Eliminación de datos</a><a href="#english">English</a></nav>
 
-<p>DentaLogistic ("la aplicación", "nosotros") es desarrollada por CoDev. Esta política describe cómo se maneja la información dentro de la aplicación.</p>
+<h1>🦷 Política de Privacidad — DentaLogistic</h1>
+<p class="fecha">Última actualización: diciembre de 2026</p>
+
+<p>DentaLogistic (“la aplicación”) es desarrollada por CoDev. Esta política explica qué información maneja la aplicación, dónde se guarda, cuándo sale del dispositivo y cómo eliminarla.</p>
 
 <h2>1. Información que maneja la aplicación</h2>
-<p>DentaLogistic es una herramienta de gestión para consultorios y clínicas dentales. La aplicación permite al doctor o personal autorizado registrar y administrar:</p>
+<p>DentaLogistic es una herramienta para consultorios y clínicas dentales. El doctor o su personal registran y administran:</p>
 <ul>
-    <li>Datos de pacientes y prospectos: nombre, fecha de nacimiento, teléfono, correo electrónico.</li>
-    <li>Historial clínico dental: tratamientos, presupuestos, citas y notas relacionadas.</li>
-    <li>Imágenes y documentos clínicos: fotos, radiografías y documentos (por ejemplo, consentimientos informados) asociados a un paciente o prospecto — función Premium de Imagenología.</li>
-    <li>Información de la clínica: nombre, dirección, datos del profesional de la salud.</li>
-    <li>Movimientos de caja (ingresos y egresos) relacionados con el funcionamiento de la clínica.</li>
+    <li>Datos de pacientes y prospectos: nombre, fecha de nacimiento, teléfono y correo electrónico.</li>
+    <li>Información clínica: odontograma, tratamientos, presupuestos, citas y notas.</li>
+    <li>Imágenes y documentos clínicos (función Premium): fotos, radiografías y documentos como consentimientos informados.</li>
+    <li>Datos de la clínica y del profesional: nombre, dirección, horario, teléfono, correo, cédula profesional, especialidad y logo.</li>
+    <li>Movimientos de caja: ingresos y egresos de la clínica.</li>
+    <li>Si el doctor conecta Google Calendar: el correo de la cuenta de Google conectada y, por cada reserva hecha en su página de reservas de Google, el nombre y el correo de quien reservó.</li>
 </ul>
 
-<h2>2. Dónde se almacena la información</h2>
-<p>Toda la información mencionada en la sección anterior (incluyendo imágenes y documentos clínicos) se almacena <strong>localmente en el dispositivo</strong> donde está instalada la aplicación (base de datos local SQLite). DentaLogistic no envía esta información a servidores externos ni a la nube. El doctor o clínica es responsable de los respaldos y la seguridad física del dispositivo donde opera la aplicación.</p>
-<p><strong>Respaldo voluntario:</strong> la aplicación ofrece una función opcional para que el doctor genere manualmente un archivo de respaldo de toda su información y lo comparta usando las apps ya instaladas en su dispositivo (por ejemplo, Google Drive, correo electrónico). Esta acción la inicia y controla el propio doctor; CoDev no tiene acceso ni control sobre el archivo de respaldo una vez que se comparte fuera de la aplicación, ni sobre dónde el doctor decide almacenarlo.</p>
+<h2>2. Dónde se guarda la información</h2>
+<p>Toda la información se guarda en una base de datos local (SQLite) dentro del dispositivo. CoDev no tiene servidores que reciban estos datos y no guarda copia de ellos. La información sale del dispositivo solo en los casos de las secciones 3 a 7, y siempre por una acción o configuración que el doctor elige.</p>
+<p>La aplicación no participa en las copias de seguridad automáticas de Android en la nube. El doctor puede generar un respaldo manual cifrado (sección 6).</p>
 
-<p><strong>Calendario del dispositivo (opcional):</strong> la aplicación ofrece funciones opcionales para llevar las citas al calendario del dispositivo: (a) exportar una cita o un conjunto de citas como archivo de calendario (.ics) y compartirlo con las apps que el doctor elija; (b) abrir la app de calendario del dispositivo con los datos de una cita precargados para que el doctor la confirme; y (c) sincronización automática, desactivada por defecto, que se activa únicamente si el doctor lo decide en <em>Mi Clínica</em>. En ese caso la aplicación crea un calendario propio llamado "DentaLogistic" <strong>de tipo local, almacenado solo en el dispositivo</strong>, y escribe en él un evento por cada cita (nombre del paciente, fecha, hora, duración y motivo de la cita). La aplicación <strong>no lee ni modifica</strong> los demás calendarios o eventos del dispositivo, y CoDev no recibe ninguno de estos datos. Los eventos pueden desaparecer o conservarse al desactivar la función, según lo elija el doctor, o al borrar los datos de la app. Los archivos .ics compartidos y cualquier copia que el doctor haga fuera de la app quedan bajo su control, no el de CoDev.</p>
-
-<h2>3. Información de suscripción y pagos</h2>
-<p>Si el usuario adquiere la versión Premium de la aplicación, el procesamiento del pago se realiza a través de <strong>Google Play Billing</strong>. DentaLogistic no almacena ni tiene acceso a datos de tarjetas de crédito/débito; estos son procesados directamente por Google de acuerdo con su propia política de privacidad.</p>
-
-<h2>4. Publicidad</h2>
-<p>La versión gratuita de DentaLogistic puede mostrar anuncios publicitarios proporcionados por redes de terceros (como Google AdMob). Estas redes pueden recopilar identificadores de dispositivo y datos de uso conforme a sus propias políticas de privacidad, con el fin de mostrar anuncios relevantes. Al adquirir la versión Premium, estos anuncios se desactivan.</p>
-
-<h2>5. Permisos utilizados</h2>
+<h2>3. Conexión opcional con Google Calendar</h2>
+<p>La conexión está apagada por defecto. Solo se activa si el doctor la enciende en Mi Clínica e inicia sesión con su cuenta de Google en la pantalla de Google. DentaLogistic nunca ve la contraseña.</p>
+<p><strong>Permiso que se pide.</strong> Solo el permiso de Google “ver y editar eventos en todos tus calendarios” (calendar.events). No se pide acceso a correo, contactos, Drive ni a la lista de calendarios.</p>
+<p><strong>Qué se envía a Google.</strong> Por cada cita, se crea o actualiza un evento en el calendario principal del doctor con: fecha, hora, duración, estado (confirmada o en espera), un aviso 30 minutos antes y un número interno de la cita. El título depende del nivel de detalle que elija el doctor:</p>
 <ul>
-    <li><strong>Internet:</strong> requerido para mostrar publicidad (versión gratuita) y procesar la suscripción Premium.</li>
-    <li><strong>Cámara:</strong> requerido para tomar fotos clínicas dentro del módulo de Imagenología (función Premium). Las fotos se guardan únicamente en la base de datos local del dispositivo.</li>
-    <li><strong>Notificaciones:</strong> requerido (Android 13 o superior) para mostrar en el propio dispositivo el recordatorio de cada cita, 30 minutos antes de su hora. Los recordatorios se programan y se muestran localmente; no se envía información a servidores.</li>
-    <li><strong>Calendario (lectura y escritura):</strong> solicitado <em>únicamente</em> si el doctor activa la sincronización opcional con el calendario en Mi Clínica. Se usa exclusivamente para crear, actualizar y eliminar los eventos de las citas dentro del calendario local "DentaLogistic" creado por la app. No se usa para ningún otro fin ni se comparte con terceros. Si no se activa la función, el permiso no se solicita.</li>
-    <li><strong>Iniciar al encender el dispositivo:</strong> permite reprogramar los recordatorios de citas después de reiniciar el teléfono. No recopila información.</li>
-    <li><strong>Almacenamiento / galería:</strong> requerido para generar y compartir archivos PDF de presupuestos y agendas, seleccionar el logo de la clínica (función Premium), adjuntar imágenes o documentos existentes al módulo de Imagenología (función Premium), y para la función opcional de respaldo/restauración de la información de la app.</li>
+    <li>Mínimo: “Cita DentaLogistic”, sin nombre.</li>
+    <li>Nombre: “Cita — nombre del paciente”.</li>
+    <li>Completo: además, el motivo de la cita en la descripción del evento.</li>
+</ul>
+<p><strong>Qué se lee de Google.</strong> La aplicación lee los eventos del calendario principal desde el día de hoy para mantener al día las citas que ella misma creó y para importar las reservas hechas en la página de reservas de Google del doctor. De una reserva guarda la fecha, la hora, el nombre y el correo de quien reservó. Los eventos sin invitados, de todo el día, pasados o cancelados se ignoran y no se guardan. También lee el correo de la cuenta conectada para mostrar qué cuenta está en uso.</p>
+<p><strong>Cómo viaja.</strong> Los datos van directo entre el dispositivo y Google por conexión cifrada (HTTPS). No pasan por servidores de CoDev. Los eventos quedan en la cuenta de Google del doctor y se rigen también por la Política de privacidad de Google.</p>
+<p><strong>Para qué se usa.</strong> Solo para mantener la agenda de la aplicación y el calendario de Google iguales. No se usa para publicidad, no se vende, no se comparte con terceros, no se usa para entrenar modelos de inteligencia artificial y ninguna persona de CoDev la lee.</p>
+<p><strong>Uso limitado.</strong> El uso y la transferencia a cualquier otra aplicación de la información recibida de las API de Google por parte de DentaLogistic cumplen con la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Datos de Usuario de los Servicios de API de Google</a> (Google API Services User Data Policy), incluidos los requisitos de Uso Limitado.</p>
+<p><strong>Cómo desconectar.</strong> En Mi Clínica, “Desconectar”. La aplicación revoca el permiso y ofrece borrar del calendario de Google los eventos que creó. El permiso también se puede quitar en la cuenta de Google, en Seguridad, sección de apps de terceros con acceso a la cuenta.</p>
+
+<h2>4. Página de reservas y recordatorios por WhatsApp</h2>
+<p>El doctor puede guardar el enlace de su página de reservas de Google. La aplicación lo incluye, si el doctor quiere, como código QR en los PDF y como línea en los mensajes de WhatsApp. La página de reservas es un servicio de Google: quien reserva entrega sus datos a Google según las condiciones de Google.</p>
+<p>Los recordatorios y la agenda por WhatsApp abren WhatsApp con un mensaje ya escrito (nombre del paciente, fecha y hora de la cita, datos de la clínica). El doctor revisa el mensaje y decide si lo envía.</p>
+
+<h2>5. Calendario del dispositivo (opcional)</h2>
+<p>La aplicación puede exportar citas como archivo .ics, abrir la app de calendario del teléfono con una cita prellenada y, si el doctor lo activa en Mi Clínica, crear un calendario local llamado “DentaLogistic” en el teléfono con un evento por cita (nombre del paciente, fecha, hora, duración y motivo). La aplicación no lee ni cambia otros calendarios del dispositivo con esta función, y CoDev no recibe estos datos.</p>
+
+<h2>6. Archivos que el doctor comparte</h2>
+<p>Presupuestos, agendas y cortes de caja en PDF, archivos .ics y respaldos salen del dispositivo solo cuando el doctor los comparte con una app que él elige (WhatsApp, correo, Google Drive u otra). El respaldo se cifra con AES-256 y una contraseña que elige el doctor. CoDev no recibe ni controla estos archivos una vez compartidos.</p>
+
+<h2>7. Suscripción, pagos y publicidad</h2>
+<p><strong>Pagos.</strong> La suscripción Premium se cobra con Google Play. DentaLogistic no ve ni guarda datos de tarjetas. En el dispositivo solo guarda el estado de la suscripción y el comprobante de compra que entrega Google Play.</p>
+<p><strong>Publicidad.</strong> La versión gratuita muestra anuncios de Google AdMob. El SDK de anuncios de Google recopila el identificador de publicidad del dispositivo, la dirección IP (que permite estimar una ubicación aproximada), interacciones con los anuncios y la app, y datos de diagnóstico, para mostrar anuncios, medirlos y prevenir fraude. A AdMob no se le envía ningún dato de pacientes ni de la clínica. El identificador de publicidad se puede restablecer o borrar en los ajustes de Android. Con Premium no se muestran anuncios.</p>
+
+<h2>8. Permisos de Android</h2>
+<ul>
+    <li><strong>Internet y estado de la red:</strong> anuncios, compras con Google Play, Google Calendar (si se conecta) y saber si hay conexión antes de sincronizar.</li>
+    <li><strong>Facturación de Google Play:</strong> suscripción Premium.</li>
+    <li><strong>Identificador de publicidad:</strong> anuncios de la versión gratuita.</li>
+    <li><strong>Cámara:</strong> fotos clínicas en Imagenología (Premium). Las fotos se guardan solo en el dispositivo.</li>
+    <li><strong>Notificaciones:</strong> aviso de cada cita 30 minutos antes y aviso de reservas nuevas de Google. Se generan en el dispositivo.</li>
+    <li><strong>Iniciar al encender el dispositivo:</strong> reprogramar los avisos de citas después de reiniciar.</li>
+    <li><strong>Calendario (lectura y escritura):</strong> solo si el doctor activa el calendario local “DentaLogistic” en Mi Clínica.</li>
+    <li><strong>Almacenamiento (solo Android 12 o anterior):</strong> guardar y compartir PDF y respaldos. En versiones nuevas se usa el selector de archivos del sistema, sin permiso de almacenamiento.</li>
 </ul>
 
-<h2>6. Responsabilidad sobre datos de pacientes</h2>
-<p>DentaLogistic es una herramienta de uso profesional. El doctor o clínica que utiliza la aplicación es responsable de cumplir con la normativa de protección de datos de salud aplicable en su localidad (por ejemplo, en México, la Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados y disposiciones de la NOM-004 sobre expedientes clínicos), incluyendo el consentimiento de los pacientes para el tratamiento de su información.</p>
+<h2>9. Seguridad</h2>
+<p>La información viaja cifrada cuando sale del dispositivo (HTTPS) y el respaldo manual va cifrado. La base de datos local depende de la seguridad del dispositivo: recomendamos usar bloqueo de pantalla y cifrado del teléfono.</p>
 
-<h2>7. Menores de edad</h2>
-<p>La aplicación está diseñada para ser utilizada por profesionales de la salud dental (doctores, personal administrativo) y no está dirigida a niños. Puede contener información de pacientes menores de edad ingresada por el profesional de la salud bajo su propia responsabilidad legal y con el consentimiento correspondiente de sus tutores.</p>
+<h2>10. Conservación y eliminación</h2>
+<p>La información se conserva en el dispositivo hasta que el doctor la elimina. Los pacientes con expediente clínico se archivan para no perder el expediente y se pueden reactivar. Para borrar todo, el doctor puede desinstalar la aplicación o borrar sus datos en los ajustes de Android. Los eventos en Google Calendar se borran desde la aplicación al desconectar o directamente en Google Calendar. Más detalle en la página de <a href="data-deletion.html">Eliminación de datos de DentaLogistic</a>.</p>
 
-<h2>8. Cambios a esta política</h2>
-<p>Esta política puede actualizarse periódicamente para reflejar cambios en la aplicación o en requerimientos legales. La fecha de la última actualización se muestra al inicio de este documento.</p>
+<h2>11. Responsabilidad sobre los datos de pacientes</h2>
+<p>DentaLogistic es una herramienta profesional. El doctor o la clínica es responsable de los datos de sus pacientes y de cumplir la normativa aplicable; en México, la Ley Federal de Protección de Datos Personales en Posesión de los Particulares y la NOM-004-SSA3-2012 del expediente clínico, incluido el aviso de privacidad y el consentimiento de sus pacientes. Los pacientes ejercen sus derechos de acceso, rectificación, cancelación y oposición ante su doctor o clínica.</p>
 
-<h2>9. Contacto</h2>
+<h2>12. Menores de edad</h2>
+<p>La aplicación está dirigida a profesionales de la salud dental y no a niños. Puede contener datos de pacientes menores capturados por el profesional bajo su responsabilidad y con el consentimiento de sus tutores.</p>
+
+<h2>13. Cambios y contacto</h2>
+<p>Esta política puede cambiar con nuevas funciones o requisitos legales; la fecha de arriba indica la última versión.</p>
 <div class="contacto">
-    <p>Si tienes preguntas sobre esta política de privacidad, puedes contactarnos en:</p>
     <p><strong>Correo:</strong> codev.app.desarrollo@gmail.com</p>
     <p><strong>Desarrollador:</strong> CoDev</p>
+</div>
+
+<div class="english" id="english" lang="en">
+<h2>Google user data (English summary)</h2>
+<p>DentaLogistic, by CoDev, is an appointment and patient management app for dental clinics. All clinic data is stored only on the device; CoDev has no servers and keeps no copy.</p>
+<p>Google Calendar sync is optional and off by default. When the dentist turns it on, the app requests only the <code>calendar.events</code> scope. It creates, updates and deletes one event per appointment in the dentist's primary calendar, and reads events from today onward in that calendar to keep appointments in sync and to import bookings made through the dentist's Google Calendar appointment schedule (date, time, and the booker's name and email). Events without guests, all-day, past or cancelled events are ignored and not stored. The app also reads the connected account's email address to show which account is in use.</p>
+<p>Google user data travels only between the device and Google over HTTPS. It is used only to keep the app's schedule and Google Calendar in sync. It is not used for advertising, not sold, not shared with third parties, not used to train AI models, and not read by any person at CoDev.</p>
+<p>DentaLogistic's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<p>To disconnect, use “Desconectar” in Mi Clínica: the app revokes access and offers to delete the events it created. Access can also be removed from the Google Account's third-party connections page. Contact: codev.app.desarrollo@gmail.com.</p>
 </div>
 
 </body>
